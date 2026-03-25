@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.env
+temp/
+/tmp/
+*.log
+.vscode/
+.idea/
+*.docx
+*.pdf
+# Keeping model files as they are small and essential for this project
+# model/

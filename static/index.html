@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Land Records NER | BiLSTM-CRF Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="blob-bg">
+        <div class="blob"></div>
+        <div class="blob"></div>
+        <div class="blob"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <div class="badge">Advanced NLP Engine</div>
+            <h1>Indic Land Record <br><span class="gradient-text">Entity Extractor</span></h1>
+            <p>High-precision Named Entity Recognition for multi-regional land registry documents using BiLSTM-CRF architecture.</p>
+        </header>
+
+        <section class="main-card">
+            <div class="input-header">
+                <h3>Document Content</h3>
+                <div class="lang-chips">
+                    <span>Hindi</span>
+                    <span>Telugu</span>
+                </div>
+            </div>
+            <textarea id="inputText" placeholder="Paste your land record text here... e.g., खाता संख्या 102 सर्वे नंबर 45/2 रामपुर"></textarea>
+            
+            <div class="btn-container">
+                <button id="extractBtn">
+                    <span id="btnText">Analyze Record</span>
+                    <div id="loader" class="loader"></div>
+                </button>
+            </div>
+        </section>
+
+        <section id="resultsPanel" class="results-grid hidden">
+            <div class="card result-card">
+                <div class="card-header">
+                    <div class="dot red"></div>
+                    <h4>Insight Visualization</h4>
+                </div>
+                <div id="highlightedView" class="highlight-box">
+                    <!-- Results will be injected here -->
+                </div>
+            </div>
+
+            <div class="card result-card">
+                <div class="card-header">
+                    <div class="dot blue"></div>
+                    <h4>Structured Data</h4>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Entity</th>
+                                <th>Category</th>
+                                <th>Confidence</th>
+                            </tr>
+                        </thead>
+                        <tbody id="entityBody">
+                        </tbody>
+                    </table>
+                </div>
+                <div id="noEntities" class="empty-state hidden">No specialized entities detected.</div>
+            </div>
+        </section>
+
+        <footer>
+            Built with PyTorch & FastAPI • Optimized for Indian Languages
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

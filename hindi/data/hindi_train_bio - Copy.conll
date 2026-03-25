@@ -1,0 +1,2823 @@
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.25	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+63/9	I-SURVEY_NO
+गांव	B-VILLAGE
+रामपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+नरेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.9	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+01/01/2020	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+210/4	I-SURVEY_NO
+गांव	B-VILLAGE
+लक्ष्मीपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+78/2	I-SURVEY_NO
+गांव	B-VILLAGE
+सत्यनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+विनोद	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+26/11/2022	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+266/4	I-SURVEY_NO
+गांव	B-VILLAGE
+कैलासनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+27/10/2022	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+118/2	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+382	I-SURVEY_NO
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+56/1	I-SURVEY_NO
+गांव	B-VILLAGE
+महादेवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+कमलेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+26/11/2022	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+76/4	I-SURVEY_NO
+गांव	B-VILLAGE
+लक्ष्मीपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+कमलेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+4.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+08/03/2021	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+118/2	I-SURVEY_NO
+गांव	B-VILLAGE
+राजूपेट	I-VILLAGE
+नाम	B-OWNER_NAME
+संजय	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+21/07/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+88/1	I-SURVEY_NO
+गांव	B-VILLAGE
+विजयनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+91/3	I-SURVEY_NO
+गांव	B-VILLAGE
+श्रीनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+245/3	I-SURVEY_NO
+गांव	B-VILLAGE
+सूर्यनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+मोहन	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+10/03/2021	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+72/1	I-SURVEY_NO
+गांव	B-VILLAGE
+विजयनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+आशीष	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+08/03/2021	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+388	I-SURVEY_NO
+नाम	B-OWNER_NAME
+मोहन	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+81	I-SURVEY_NO
+नाम	B-OWNER_NAME
+मनीष	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+78/2	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+नाम	B-OWNER_NAME
+शंकर	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.6	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+21/07/2023	I-DATE
+
+दिनांक	B-DATE
+25/04/2021	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+101/5	I-SURVEY_NO
+गांव	B-VILLAGE
+जनकपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+रोहित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+16/04/2021	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+192	I-SURVEY_NO
+नाम	B-OWNER_NAME
+शंकर	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.25	I-AREA
+एकड़	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.8	I-AREA
+एकड़	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+89/4	I-SURVEY_NO
+गांव	B-VILLAGE
+जयपुर	I-VILLAGE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+हेक्टेयर	I-AREA
+
+दिनांक	B-DATE
+01/01/2020	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+89/4	I-SURVEY_NO
+गांव	B-VILLAGE
+देवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+पंकज	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+26/11/2022	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.25	I-AREA
+एकड़	I-AREA
+
+दिनांक	B-DATE
+06/12/2023	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+89/4	I-SURVEY_NO
+गांव	B-VILLAGE
+रामनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+कपिल	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+03/02/2020	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+245/3	I-SURVEY_NO
+गांव	B-VILLAGE
+श्रीनगर	I-VILLAGE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+381	I-SURVEY_NO
+नाम	B-OWNER_NAME
+राजेश	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+49/5	I-SURVEY_NO
+गांव	B-VILLAGE
+देवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+कपिल	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+16/04/2021	I-DATE
+
+दिनांक	B-DATE
+01/08/2020	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+305/7	I-SURVEY_NO
+गांव	B-VILLAGE
+गोकुलपुर	I-VILLAGE
+
+दिनांक	B-DATE
+27/10/2022	I-DATE
+को	O
+पंजीकरण	O
+
+दिनांक	B-DATE
+23/10/2020	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+19/3	I-SURVEY_NO
+गांव	B-VILLAGE
+शिवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+दिनेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+06/12/2023	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+एकड़	I-AREA
+
+दिनांक	B-DATE
+10/03/2021	I-DATE
+को	O
+पंजीकरण	O
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+225	I-SURVEY_NO
+नाम	B-OWNER_NAME
+सुरेश	I-OWNER_NAME
+
+दिनांक	B-DATE
+01/08/2020	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+63/9	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+नाम	B-OWNER_NAME
+सीताराम	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+17/12/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+34/2	I-SURVEY_NO
+गांव	B-VILLAGE
+शांतिनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+दीपक	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.75	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+17/12/2023	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.0	I-AREA
+हेक्टेयर	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.25	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+470	I-SURVEY_NO
+नाम	B-OWNER_NAME
+सुरेश	I-OWNER_NAME
+
+दिनांक	B-DATE
+16/04/2021	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+266/4	I-SURVEY_NO
+गांव	B-VILLAGE
+रामनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+ललित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.2	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+02/09/2020	I-DATE
+
+दिनांक	B-DATE
+23/10/2020	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+266/4	I-SURVEY_NO
+गांव	B-VILLAGE
+शांतिनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+शंकर	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+27/10/2022	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+72/1	I-SURVEY_NO
+गांव	B-VILLAGE
+नारायणपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+दीपक	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.4	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+19/03/2022	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.75	I-AREA
+एकड़	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.5	I-AREA
+एकड़	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+
+दिनांक	B-DATE
+11/09/2021	I-DATE
+को	O
+पंजीकरण	O
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.4	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+123/7	I-SURVEY_NO
+गांव	B-VILLAGE
+रामनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+ललित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+28/08/2023	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+473	I-SURVEY_NO
+नाम	B-OWNER_NAME
+योगेश	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+118/2	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+नाम	B-OWNER_NAME
+पंकज	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.75	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+23/10/2020	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+78/2	I-SURVEY_NO
+गांव	B-VILLAGE
+नारायणपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+30/07/2023	I-DATE
+
+दिनांक	B-DATE
+14/10/2021	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+305/7	I-SURVEY_NO
+गांव	B-VILLAGE
+शांतिनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+संजय	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+06/12/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+101/5	I-SURVEY_NO
+गांव	B-VILLAGE
+माधवपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+245/3	I-SURVEY_NO
+गांव	B-VILLAGE
+अमरपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+राजेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+09/06/2022	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+266/4	I-SURVEY_NO
+गांव	B-VILLAGE
+प्रेमनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+19/3	I-SURVEY_NO
+गांव	B-VILLAGE
+हनुमाननगर	I-VILLAGE
+नाम	B-OWNER_NAME
+रोहित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+20/09/2021	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.75	I-AREA
+एकड़	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.2	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+201/3	I-SURVEY_NO
+गांव	B-VILLAGE
+विजयनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+कपिल	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+25/04/2021	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+319	I-SURVEY_NO
+नाम	B-OWNER_NAME
+अरुण	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.9	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+363	I-SURVEY_NO
+नाम	B-OWNER_NAME
+रामलाल	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+300/2	I-SURVEY_NO
+गांव	B-VILLAGE
+हनुमाननगर	I-VILLAGE
+नाम	B-OWNER_NAME
+योगेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+14/06/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+101/5	I-SURVEY_NO
+गांव	B-VILLAGE
+माधवपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+159/6	I-SURVEY_NO
+गांव	B-VILLAGE
+राजूपेट	I-VILLAGE
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.4	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+27/10/2022	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+112	I-SURVEY_NO
+गांव	B-VILLAGE
+गोपालनगर	I-VILLAGE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+417	I-SURVEY_NO
+नाम	B-OWNER_NAME
+राकेश	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+19/3	I-SURVEY_NO
+गांव	B-VILLAGE
+अशोकनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+सुनील	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+21/07/2023	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+हेक्टेयर	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.8	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+300/2	I-SURVEY_NO
+गांव	B-VILLAGE
+प्रेमनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+सुनील	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+31/12/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+112	I-SURVEY_NO
+गांव	B-VILLAGE
+आदर्शनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+अमित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+4.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+06/12/2023	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.9	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+313	I-SURVEY_NO
+नाम	B-OWNER_NAME
+रोहित	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+324	I-SURVEY_NO
+नाम	B-OWNER_NAME
+कमलेश	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+145	I-SURVEY_NO
+नाम	B-OWNER_NAME
+शंकर	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+409	I-SURVEY_NO
+नाम	B-OWNER_NAME
+दिनेश	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+112	I-SURVEY_NO
+गांव	B-VILLAGE
+शांतिनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+रोहित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+4.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+23/10/2020	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+287	I-SURVEY_NO
+नाम	B-OWNER_NAME
+राकेश	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+45/9	I-SURVEY_NO
+गांव	B-VILLAGE
+रामपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+रोहित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+19/03/2022	I-DATE
+
+दिनांक	B-DATE
+14/10/2021	I-DATE
+को	O
+पंजीकरण	O
+
+दिनांक	B-DATE
+20/09/2021	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+76/4	I-SURVEY_NO
+गांव	B-VILLAGE
+राजूपेट	I-VILLAGE
+नाम	B-OWNER_NAME
+अनिल	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+26/11/2022	I-DATE
+
+दिनांक	B-DATE
+28/08/2023	I-DATE
+को	O
+पंजीकरण	O
+
+दिनांक	B-DATE
+01/01/2020	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+123/7	I-SURVEY_NO
+गांव	B-VILLAGE
+रामनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+118/2	I-SURVEY_NO
+गांव	B-VILLAGE
+नवीनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+112	I-SURVEY_NO
+गांव	B-VILLAGE
+जयपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.8	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+30/07/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+112	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+
+दिनांक	B-DATE
+15/02/2020	I-DATE
+को	O
+पंजीकरण	O
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+375	I-SURVEY_NO
+नाम	B-OWNER_NAME
+रामलाल	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+245/3	I-SURVEY_NO
+गांव	B-VILLAGE
+लक्ष्मीपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+महेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.75	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+26/11/2022	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+एकड़	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.8	I-AREA
+एकड़	I-AREA
+
+दिनांक	B-DATE
+05/11/2022	I-DATE
+को	O
+पंजीकरण	O
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+235	I-SURVEY_NO
+नाम	B-OWNER_NAME
+रवि	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+84/8	I-SURVEY_NO
+गांव	B-VILLAGE
+शांतिनगर	I-VILLAGE
+
+दिनांक	B-DATE
+29/05/2022	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+45/9	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+नाम	B-OWNER_NAME
+पंकज	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+05/05/2022	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.75	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+361	I-SURVEY_NO
+नाम	B-OWNER_NAME
+रोहित	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+173	I-SURVEY_NO
+नाम	B-OWNER_NAME
+महेश	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+56/1	I-SURVEY_NO
+गांव	B-VILLAGE
+प्रेमनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+ललित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+14/06/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+76/4	I-SURVEY_NO
+गांव	B-VILLAGE
+लक्ष्मीपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+अमित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+19/03/2022	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+140/5	I-SURVEY_NO
+गांव	B-VILLAGE
+जनकपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+विनोद	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+03/02/2020	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+98/7	I-SURVEY_NO
+गांव	B-VILLAGE
+जनकपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+19/3	I-SURVEY_NO
+गांव	B-VILLAGE
+नारायणपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+मोहन	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.6	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+06/12/2023	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+430	I-SURVEY_NO
+नाम	B-OWNER_NAME
+संजय	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+201/3	I-SURVEY_NO
+गांव	B-VILLAGE
+माधवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+सचिन	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+14/06/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+118/2	I-SURVEY_NO
+गांव	B-VILLAGE
+विजयनगर	I-VILLAGE
+
+दिनांक	B-DATE
+17/12/2023	I-DATE
+को	O
+पंजीकरण	O
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+156	I-SURVEY_NO
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+112	I-SURVEY_NO
+गांव	B-VILLAGE
+नवीनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+विनोद	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+14/10/2021	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+45/9	I-SURVEY_NO
+गांव	B-VILLAGE
+गणेशनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+10/03/2021	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.6	I-AREA
+हेक्टेयर	I-AREA
+
+दिनांक	B-DATE
+15/02/2020	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+72/1	I-SURVEY_NO
+गांव	B-VILLAGE
+देवपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+140/5	I-SURVEY_NO
+गांव	B-VILLAGE
+लक्ष्मीपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+अरुण	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.0	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+17/12/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+49/5	I-SURVEY_NO
+गांव	B-VILLAGE
+अशोकनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+दीपक	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+4.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+03/02/2020	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+19/3	I-SURVEY_NO
+गांव	B-VILLAGE
+गोपालनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+सचिन	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+21/07/2023	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.5	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+67/8	I-SURVEY_NO
+गांव	B-VILLAGE
+गोकुलपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+112	I-SURVEY_NO
+गांव	B-VILLAGE
+नवीनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+सचिन	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.9	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+20/09/2021	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+305/7	I-SURVEY_NO
+गांव	B-VILLAGE
+रामपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+अरुण	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+25/04/2021	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+79	I-SURVEY_NO
+नाम	B-OWNER_NAME
+मोहन	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+84/8	I-SURVEY_NO
+गांव	B-VILLAGE
+देवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+ललित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+05/11/2022	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+123/7	I-SURVEY_NO
+गांव	B-VILLAGE
+गोकुलपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+राजेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+26/11/2022	I-DATE
+
+दिनांक	B-DATE
+17/12/2023	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+90/6	I-SURVEY_NO
+गांव	B-VILLAGE
+नवीनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+76/4	I-SURVEY_NO
+गांव	B-VILLAGE
+अमरपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+शंकर	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+4.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+12/08/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+17/2	I-SURVEY_NO
+गांव	B-VILLAGE
+राजूपेट	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+101/5	I-SURVEY_NO
+गांव	B-VILLAGE
+नारायणपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+अजय	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.75	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+16/04/2021	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.0	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+384	I-SURVEY_NO
+नाम	B-OWNER_NAME
+अमित	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+76/4	I-SURVEY_NO
+गांव	B-VILLAGE
+नारायणपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+शंकर	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.75	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+03/02/2020	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+300/2	I-SURVEY_NO
+गांव	B-VILLAGE
+महादेवपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+123/7	I-SURVEY_NO
+गांव	B-VILLAGE
+हनुमाननगर	I-VILLAGE
+नाम	B-OWNER_NAME
+कपिल	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+15/02/2020	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+500	I-SURVEY_NO
+नाम	B-OWNER_NAME
+अमित	I-OWNER_NAME
+
+दिनांक	B-DATE
+06/12/2023	I-DATE
+को	O
+पंजीकरण	O
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.5	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+77	I-SURVEY_NO
+नाम	B-OWNER_NAME
+कपिल	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+72/1	I-SURVEY_NO
+गांव	B-VILLAGE
+अशोकनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+123/7	I-SURVEY_NO
+गांव	B-VILLAGE
+हनुमाननगर	I-VILLAGE
+नाम	B-OWNER_NAME
+मोहन	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.9	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+08/03/2021	I-DATE
+
+दिनांक	B-DATE
+15/02/2020	I-DATE
+को	O
+पंजीकरण	O
+
+दिनांक	B-DATE
+01/01/2020	I-DATE
+को	O
+पंजीकरण	O
+
+दिनांक	B-DATE
+05/11/2022	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+245/3	I-SURVEY_NO
+गांव	B-VILLAGE
+अमरपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+63/9	I-SURVEY_NO
+गांव	B-VILLAGE
+श्रीनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+रामलाल	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+28/08/2023	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+109	I-SURVEY_NO
+नाम	B-OWNER_NAME
+राकेश	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+118/2	I-SURVEY_NO
+गांव	B-VILLAGE
+गणेशनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+दिनेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+07/01/2021	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.25	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+495	I-SURVEY_NO
+नाम	B-OWNER_NAME
+पंकज	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+105	I-SURVEY_NO
+नाम	B-OWNER_NAME
+अजय	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.8	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+17/2	I-SURVEY_NO
+गांव	B-VILLAGE
+लक्ष्मीपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+सुनील	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+12/08/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+63/9	I-SURVEY_NO
+गांव	B-VILLAGE
+श्रीनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+राकेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+28/08/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+88/1	I-SURVEY_NO
+गांव	B-VILLAGE
+प्रेमनगर	I-VILLAGE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+423	I-SURVEY_NO
+नाम	B-OWNER_NAME
+अमित	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+16	I-SURVEY_NO
+नाम	B-OWNER_NAME
+मनीष	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+98/7	I-SURVEY_NO
+गांव	B-VILLAGE
+कैलासनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+अरुण	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+21/07/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+91/3	I-SURVEY_NO
+गांव	B-VILLAGE
+अशोकनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+72/1	I-SURVEY_NO
+गांव	B-VILLAGE
+रामपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+रोहित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+15/02/2020	I-DATE
+
+दिनांक	B-DATE
+14/10/2021	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+88/1	I-SURVEY_NO
+गांव	B-VILLAGE
+अशोकनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+210/4	I-SURVEY_NO
+गांव	B-VILLAGE
+महादेवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+मनीष	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+10/03/2021	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.2	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+84/8	I-SURVEY_NO
+गांव	B-VILLAGE
+सूर्यनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+101/5	I-SURVEY_NO
+गांव	B-VILLAGE
+गोपालनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+ललित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+21/07/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+34/2	I-SURVEY_NO
+गांव	B-VILLAGE
+हनुमाननगर	I-VILLAGE
+नाम	B-OWNER_NAME
+विनोद	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+23/10/2020	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+112	I-SURVEY_NO
+गांव	B-VILLAGE
+हनुमाननगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+56/1	I-SURVEY_NO
+गांव	B-VILLAGE
+जनकपुर	I-VILLAGE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+166	I-SURVEY_NO
+नाम	B-OWNER_NAME
+रवि	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+88/1	I-SURVEY_NO
+गांव	B-VILLAGE
+अशोकनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+63/9	I-SURVEY_NO
+गांव	B-VILLAGE
+सूर्यनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+56/1	I-SURVEY_NO
+गांव	B-VILLAGE
+सत्यनगर	I-VILLAGE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+123/7	I-SURVEY_NO
+गांव	B-VILLAGE
+श्रीनगर	I-VILLAGE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.8	I-AREA
+हेक्टेयर	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+391	I-SURVEY_NO
+नाम	B-OWNER_NAME
+शंकर	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.2	I-AREA
+हेक्टेयर	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+399	I-SURVEY_NO
+नाम	B-OWNER_NAME
+सुनील	I-OWNER_NAME
+
+दिनांक	B-DATE
+30/07/2023	I-DATE
+को	O
+पंजीकरण	O
+
+दिनांक	B-DATE
+06/12/2023	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+300/2	I-SURVEY_NO
+गांव	B-VILLAGE
+आदर्शनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+सीताराम	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+4.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+11/09/2021	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+396	I-SURVEY_NO
+नाम	B-OWNER_NAME
+आशीष	I-OWNER_NAME
+
+दिनांक	B-DATE
+19/03/2022	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+49/5	I-SURVEY_NO
+गांव	B-VILLAGE
+शिवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+अमित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+21/07/2023	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+181	I-SURVEY_NO
+नाम	B-OWNER_NAME
+कमलेश	I-OWNER_NAME
+
+दिनांक	B-DATE
+01/08/2020	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+56/1	I-SURVEY_NO
+गांव	B-VILLAGE
+अमरपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+ललित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+12/08/2023	I-DATE
+
+दिनांक	B-DATE
+31/12/2023	I-DATE
+को	O
+पंजीकरण	O
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+एकड़	I-AREA
+
+दिनांक	B-DATE
+20/09/2021	I-DATE
+को	O
+पंजीकरण	O
+
+दिनांक	B-DATE
+26/11/2022	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+266/4	I-SURVEY_NO
+गांव	B-VILLAGE
+जयपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+सुनील	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.8	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+01/01/2020	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+55/6	I-SURVEY_NO
+गांव	B-VILLAGE
+बालाजीपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+34/2	I-SURVEY_NO
+गांव	B-VILLAGE
+कैलासनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+49/5	I-SURVEY_NO
+गांव	B-VILLAGE
+सूर्यनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+महेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+17/12/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+305/7	I-SURVEY_NO
+गांव	B-VILLAGE
+अशोकनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+दिनेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.75	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+28/08/2023	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.75	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+112	I-SURVEY_NO
+गांव	B-VILLAGE
+रामपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+कमलेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+27/10/2022	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+4.0	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+67/8	I-SURVEY_NO
+गांव	B-VILLAGE
+माधवपुर	I-VILLAGE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+368	I-SURVEY_NO
+नाम	B-OWNER_NAME
+रवि	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+72/1	I-SURVEY_NO
+गांव	B-VILLAGE
+बालाजीपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+रवि	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+01/01/2020	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+78/2	I-SURVEY_NO
+गांव	B-VILLAGE
+विजयनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+विकास	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.75	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+03/02/2020	I-DATE
+
+दिनांक	B-DATE
+27/10/2022	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+118/2	I-SURVEY_NO
+गांव	B-VILLAGE
+नारायणपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.75	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+09/06/2022	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+499	I-SURVEY_NO
+नाम	B-OWNER_NAME
+सचिन	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+67/8	I-SURVEY_NO
+गांव	B-VILLAGE
+श्रीनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+कमलेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.75	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+14/06/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+19/3	I-SURVEY_NO
+गांव	B-VILLAGE
+बालाजीपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+योगेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+05/05/2022	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.0	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+90/6	I-SURVEY_NO
+गांव	B-VILLAGE
+शांतिनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+159/6	I-SURVEY_NO
+गांव	B-VILLAGE
+शांतिनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+मोहन	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+14/06/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+140/5	I-SURVEY_NO
+गांव	B-VILLAGE
+रामपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+राकेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+14/10/2021	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+245/3	I-SURVEY_NO
+गांव	B-VILLAGE
+कृष्णापुर	I-VILLAGE
+नाम	B-OWNER_NAME
+राकेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+27/10/2022	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+90/6	I-SURVEY_NO
+गांव	B-VILLAGE
+श्रीनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+84/8	I-SURVEY_NO
+गांव	B-VILLAGE
+नारायणपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+राजेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.4	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+14/06/2023	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.6	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+67/8	I-SURVEY_NO
+गांव	B-VILLAGE
+माधवपुर	I-VILLAGE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+137	I-SURVEY_NO
+नाम	B-OWNER_NAME
+रवि	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+17/2	I-SURVEY_NO
+गांव	B-VILLAGE
+नारायणपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+सुरेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+09/06/2022	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+216	I-SURVEY_NO
+नाम	B-OWNER_NAME
+आशीष	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+76/4	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+
+दिनांक	B-DATE
+12/08/2023	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+34/2	I-SURVEY_NO
+गांव	B-VILLAGE
+हनुमाननगर	I-VILLAGE
+
+दिनांक	B-DATE
+25/04/2021	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+72/1	I-SURVEY_NO
+गांव	B-VILLAGE
+महादेवपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+88/1	I-SURVEY_NO
+गांव	B-VILLAGE
+विजयनगर	I-VILLAGE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.25	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+90/6	I-SURVEY_NO
+गांव	B-VILLAGE
+प्रेमनगर	I-VILLAGE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+488	I-SURVEY_NO
+नाम	B-OWNER_NAME
+रोहित	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+56/1	I-SURVEY_NO
+गांव	B-VILLAGE
+शिवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+राजेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.9	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+29/05/2022	I-DATE
+
+दिनांक	B-DATE
+07/01/2021	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+201/3	I-SURVEY_NO
+गांव	B-VILLAGE
+अशोकनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+अरुण	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+19/03/2022	I-DATE
+
+दिनांक	B-DATE
+30/07/2023	I-DATE
+को	O
+पंजीकरण	O
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+373	I-SURVEY_NO
+नाम	B-OWNER_NAME
+सुरेश	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+88/1	I-SURVEY_NO
+गांव	B-VILLAGE
+देवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+सुरेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+26/11/2022	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+91/3	I-SURVEY_NO
+गांव	B-VILLAGE
+रामपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+विकास	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.2	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+31/12/2023	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+27	I-SURVEY_NO
+नाम	B-OWNER_NAME
+सुरेश	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+51	I-SURVEY_NO
+नाम	B-OWNER_NAME
+मनीष	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+67/8	I-SURVEY_NO
+गांव	B-VILLAGE
+गणेशनगर	I-VILLAGE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+हेक्टेयर	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+33	I-SURVEY_NO
+नाम	B-OWNER_NAME
+राकेश	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+463	I-SURVEY_NO
+नाम	B-OWNER_NAME
+अरुण	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+19/3	I-SURVEY_NO
+गांव	B-VILLAGE
+अमरपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+76/4	I-SURVEY_NO
+गांव	B-VILLAGE
+श्रीनगर	I-VILLAGE
+
+दिनांक	B-DATE
+11/09/2021	I-DATE
+को	O
+पंजीकरण	O
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.2	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+201/3	I-SURVEY_NO
+गांव	B-VILLAGE
+कैलासनगर	I-VILLAGE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+224	I-SURVEY_NO
+नाम	B-OWNER_NAME
+अमित	I-OWNER_NAME
+
+दिनांक	B-DATE
+28/08/2023	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+201/3	I-SURVEY_NO
+गांव	B-VILLAGE
+अशोकनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+विनोद	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+07/01/2021	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+एकड़	I-AREA
+
+दिनांक	B-DATE
+05/11/2022	I-DATE
+को	O
+पंजीकरण	O
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+382	I-SURVEY_NO
+नाम	B-OWNER_NAME
+कपिल	I-OWNER_NAME
+
+दिनांक	B-DATE
+16/04/2021	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+88/1	I-SURVEY_NO
+गांव	B-VILLAGE
+सत्यनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+सुनील	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+19/03/2022	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+76/4	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+49/5	I-SURVEY_NO
+गांव	B-VILLAGE
+शांतिनगर	I-VILLAGE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.25	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+12	I-SURVEY_NO
+नाम	B-OWNER_NAME
+दीपक	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+45/9	I-SURVEY_NO
+गांव	B-VILLAGE
+जयपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+अरुण	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.2	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+08/03/2021	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+266/4	I-SURVEY_NO
+गांव	B-VILLAGE
+कैलासनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+शंकर	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+31/12/2023	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.0	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+63/9	I-SURVEY_NO
+गांव	B-VILLAGE
+हनुमाननगर	I-VILLAGE
+नाम	B-OWNER_NAME
+कपिल	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+28/08/2023	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.5	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+34/2	I-SURVEY_NO
+गांव	B-VILLAGE
+विजयनगर	I-VILLAGE
+
+दिनांक	B-DATE
+30/07/2023	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+78/2	I-SURVEY_NO
+गांव	B-VILLAGE
+सत्यनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+दीपक	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.6	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+08/03/2021	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+112	I-SURVEY_NO
+गांव	B-VILLAGE
+देवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+कपिल	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+14/10/2021	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+एकड़	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+एकड़	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.8	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+443	I-SURVEY_NO
+नाम	B-OWNER_NAME
+दिनेश	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+300/2	I-SURVEY_NO
+गांव	B-VILLAGE
+अमरपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+सुनील	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.4	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+09/06/2022	I-DATE
+
+दिनांक	B-DATE
+02/09/2020	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+19/3	I-SURVEY_NO
+गांव	B-VILLAGE
+श्रीनगर	I-VILLAGE
+
+दिनांक	B-DATE
+11/09/2021	I-DATE
+को	O
+पंजीकरण	O
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+324	I-SURVEY_NO
+नाम	B-OWNER_NAME
+पंकज	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+376	I-SURVEY_NO
+नाम	B-OWNER_NAME
+राजेश	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+एकड़	I-AREA
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+82	I-SURVEY_NO
+नाम	B-OWNER_NAME
+विकास	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+201	I-SURVEY_NO
+नाम	B-OWNER_NAME
+अनिल	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+434	I-SURVEY_NO
+नाम	B-OWNER_NAME
+सीताराम	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.8	I-AREA
+एकड़	I-AREA
+
+दिनांक	B-DATE
+17/12/2023	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+90/6	I-SURVEY_NO
+गांव	B-VILLAGE
+लक्ष्मीपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+05/05/2022	I-DATE
+
+दिनांक	B-DATE
+12/08/2023	I-DATE
+को	O
+पंजीकरण	O
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+270	I-SURVEY_NO
+नाम	B-OWNER_NAME
+रामलाल	I-OWNER_NAME
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+144	I-SURVEY_NO
+नाम	B-OWNER_NAME
+नरेश	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+45/9	I-SURVEY_NO
+गांव	B-VILLAGE
+देवपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+19/03/2022	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+हेक्टेयर	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.25	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+67/8	I-SURVEY_NO
+गांव	B-VILLAGE
+हनुमाननगर	I-VILLAGE
+नाम	B-OWNER_NAME
+सचिन	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+16/04/2021	I-DATE
+
+दिनांक	B-DATE
+25/04/2021	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+56/1	I-SURVEY_NO
+गांव	B-VILLAGE
+शांतिनगर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+45/9	I-SURVEY_NO
+गांव	B-VILLAGE
+सूर्यनगर	I-VILLAGE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.9	I-AREA
+एकड़	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.8	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+140/5	I-SURVEY_NO
+गांव	B-VILLAGE
+कैलासनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+प्रदीप	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+06/12/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+17/2	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+नाम	B-OWNER_NAME
+कपिल	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.8	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+17/12/2023	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+478	I-SURVEY_NO
+नाम	B-OWNER_NAME
+सुरेश	I-OWNER_NAME
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+84/8	I-SURVEY_NO
+गांव	B-VILLAGE
+अशोकनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+संजय	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+21/07/2023	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+55/6	I-SURVEY_NO
+गांव	B-VILLAGE
+अमरपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+रवि	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+27/10/2022	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+159/6	I-SURVEY_NO
+गांव	B-VILLAGE
+देवपुर	I-VILLAGE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+90/6	I-SURVEY_NO
+गांव	B-VILLAGE
+विजयनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+रोहित	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.8	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+09/06/2022	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+462	I-SURVEY_NO
+नाम	B-OWNER_NAME
+सीताराम	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.0	I-AREA
+हेक्टेयर	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+49/5	I-SURVEY_NO
+गांव	B-VILLAGE
+कृष्णापुर	I-VILLAGE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.2	I-AREA
+हेक्टेयर	I-AREA
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.5	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+55/6	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+नाम	B-OWNER_NAME
+विनोद	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+30/07/2023	I-DATE
+
+दिनांक	B-DATE
+09/06/2022	I-DATE
+को	O
+पंजीकरण	O
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.8	I-AREA
+एकड़	I-AREA
+
+दिनांक	B-DATE
+17/12/2023	I-DATE
+को	O
+पंजीकरण	O
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+88/1	I-SURVEY_NO
+गांव	B-VILLAGE
+अमरपुर	I-VILLAGE
+नाम	B-OWNER_NAME
+कमलेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.6	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+28/08/2023	I-DATE
+
+खाता	B-SURVEY_NO
+संख्या	I-SURVEY_NO
+209	I-SURVEY_NO
+नाम	B-OWNER_NAME
+मोहन	I-OWNER_NAME
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+एकड़	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+201/3	I-SURVEY_NO
+गांव	B-VILLAGE
+विजयनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+अरुण	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+0.25	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+30/07/2023	I-DATE
+
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+हेक्टेयर	I-AREA
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+89/4	I-SURVEY_NO
+गांव	B-VILLAGE
+नवीनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+सुरेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+2.5	I-AREA
+हेक्टेयर	I-AREA
+दिनांक	B-DATE
+16/04/2021	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+118/2	I-SURVEY_NO
+गांव	B-VILLAGE
+श्रीनगर	I-VILLAGE
+नाम	B-OWNER_NAME
+योगेश	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+3.5	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+01/08/2020	I-DATE
+
+सर्वे	B-SURVEY_NO
+नंबर	I-SURVEY_NO
+34/2	I-SURVEY_NO
+गांव	B-VILLAGE
+विद्यानगर	I-VILLAGE
+नाम	B-OWNER_NAME
+विनोद	I-OWNER_NAME
+भूमि	B-AREA
+क्षेत्रफल	I-AREA
+1.0	I-AREA
+एकड़	I-AREA
+दिनांक	B-DATE
+30/07/2023	I-DATE
